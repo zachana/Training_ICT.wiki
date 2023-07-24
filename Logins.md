@@ -1,25 +1,27 @@
 Here are different accounts and websites to login to with some info on how to do it.
 
-First, you will need to download two security-authentication apps to your phone:
+****First, you will need to download two security-authentication apps to your phone:****
 
-PingID 
+****PingID 
 
-Microsoft Authenticator 
+****Microsoft Authenticator 
 
-Work laptop:
-Initial login info provided by company
-Reset password upon initial login
-If that doesn’t work, tell your supervisor
+**Work laptop:**
+* Initial login info provided by company
+* Reset password upon initial login
+* If that doesn’t work, tell your supervisor
 
-Outlook:
-Automatically logged in once you sign into laptop
-Username should be @daimlertruck.com email (or whatever email is shown), reset password using “Forgot Password”
-If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
+**Outlook:**
+* Automatically logged in once you sign into laptop
+* Username should be @daimlertruck.com email (or whatever email is shown), reset password using “Forgot Password”
+* If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
+> Call 58001 for IT challenges 
 
 Mercedes-Benz AG webpage:
-Use given Workday login info – should have an email with that info
-Gives access to DAISI and Workday – login info will be the same for MB webpage, DAISI, and Workday
-If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
+* Use given Workday login info – should have an email with that info before starting
+* Gives access to DAISI and Workday – login info will be the same for MB webpage, DAISI, and Workday
+* If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
+> Call 58001 for IT challenges 
 
 Microsoft Teams:
 If it is attempting to login with the americas.corpdir.net account, opt to sign in with another account
