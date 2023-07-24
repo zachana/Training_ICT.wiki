@@ -83,13 +83,17 @@ These steps just reiterate email :)
 
 
 # **Diagnostic Link:**
-This is a three part access process (note you must change password every 60 days or you need to rerequest access)
+This is a three part access process (note you must change password every 60 days or you need to rerequest access- last link)
+
 Part 1: Confirm Access to DTNA Connect
 * To sign into Diagnostic Link start by confirming access to the main frame with DTNA Connect
+
 Part 2: Download the Software
 * Request app through Shop IT: [IT Shop - DDC DiagnosticLink Engineering 8.18 ENU (20069319) (corpintra.net)](https://itshop.app.corpintra.net/itshop/shop/services/detail/2964386068/472532434)
+
 Part 3: Request the License
-* Request Licenense: [IT Shop - DDC DiagnosticLink Engineering 8.18 ENU (20069319) (corpintra.net)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=09af7a0347b1ad58550d95b5536d434e)
+* Request License: [IT Shop - DDC DiagnosticLink Engineering 8.18 ENU (20069319) (corpintra.net)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=09af7a0347b1ad58550d95b5536d434e)
+
 * Use DTNA Connect login info
 * If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
 > Call 58001 for IT challenges
