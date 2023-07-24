@@ -2,9 +2,9 @@ Here are different accounts and websites to login to with some info on how to do
 
 ****First, you will need to download two security-authentication apps to your phone:****
 
-****PingID 
+*PingID 
 
-****Microsoft Authenticator 
+*Microsoft Authenticator 
 
 **Work laptop:**
 * Initial login info provided by company
