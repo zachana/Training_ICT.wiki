@@ -17,13 +17,13 @@ Here are different accounts and websites to login to with some info on how to do
 * If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
 > Call 58001 for IT challenges 
 
-Mercedes-Benz AG webpage:
+****Mercedes-Benz AG webpage:
 * Use given Workday login info – should have an email with that info before starting
 * Gives access to DAISI and Workday – login info will be the same for MB webpage, DAISI, and Workday
 * If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
 > Call 58001 for IT challenges 
 
-Microsoft Teams:
+****Microsoft Teams:
 * If it is attempting to login with the americas.corpdir.net account, opt to sign in with another account
 * Login with your username that you were given (usually your last name and a letter or two of your first name)
 * Your username should be followed by @tbdir.net
@@ -52,10 +52,9 @@ Use Daimler Credentials
 * GitHub: [https://itshop.app.corpintra.net/itshop/shop/services/detail:___actionexecutionstart___/ExternalServiceAction/OTHER/$N/$N/1608468113?t:ac=1608468113/472532434](https://itshop.app.corpintra.net/itshop/shop/services/detail:___actionexecutionstart___/ExternalServiceAction/OTHER/%24N/%24N/1608468113?t:ac=1608468113/472532434)
 * If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
 
-Interns Only: 
+****Interns Only: 
 
-Intern Hub:
-@tbdir.net email for Username and Microsoft/Outlook password
-Intern Hub: [TM: Intern Hub - RESEARCH & DESIGN (sharepoint.com)](https://corptb.sharepoint.com/sites/TMInternHub/SitePages/Employee-onboarding-team-home.aspx)
-If something doesn’t work with being able to access the sharepoint, reach out to the Intern and University team – currently Fletcher Wilkin ([fletcher.wilkin@daimlertruck.com](mailto:fletcher.wilkin@daimlertruck.com)), Cambri Berning ([cambri.berning@daimlertruck.com](mailto:cambri.berning@daimlertruck.com)), Caroline Mead ([caroline.mead@daimlertruck.com](mailto:caroline.mead@daimlertruck.com)), and Heidi Howard ([heidi.howard@daimlertruck.com](mailto:heidi.howard@daimlertruck.com))
-If something with the login doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
+****Intern Hub:
+* @tbdir.net email for Username and Microsoft/Outlook password
+* Intern Hub: [TM: Intern Hub - RESEARCH & DESIGN (sharepoint.com)](https://corptb.sharepoint.com/sites/TMInternHub/SitePages/Employee-onboarding-team-home.aspx)
+* If something doesn’t work with being able to access the sharepoint, reach out to the Intern and University team – currently Fletcher Wilkin ([fletcher.wilkin@daimlertruck.com](mailto:fletcher.wilkin@daimlertruck.com)), Cambri Berning ([cambri.berning@daimlertruck.com](mailto:cambri.berning@daimlertruck.com)), Caroline Mead ([caroline.mead@daimlertruck.com](mailto:caroline.mead@daimlertruck.com)), and Heidi Howard ([heidi.howard@daimlertruck.com](mailto:heidi.howard@daimlertruck.com))
