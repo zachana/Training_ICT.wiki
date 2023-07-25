@@ -103,9 +103,32 @@ Use Daimler Credentials
 * GitHub: [https://itshop.app.corpintra.net/itshop/shop/services/detail:___actionexecutionstart___/ExternalServiceAction/OTHER/$N/$N/1608468113?t:ac=1608468113/472532434](https://itshop.app.corpintra.net/itshop/shop/services/detail:___actionexecutionstart___/ExternalServiceAction/OTHER/%24N/%24N/1608468113?t:ac=1608468113/472532434)
 * If something doesn’t work, create a ServiceNow ticket: [Create a Service Desk Ticket - DAIMLER TRUCK SERVICE PORTAL (service-now.com)](https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=d7f99b9a1b349d145dabddf59b4bcb02&sysparm_category=c68bd6491bd10410f826bb31dd4bcbb5)
 
+# **VEPS**
+There are two parts to getting VEPS 
+Use Daimler Credentials
+- download file: 
+[\\STNAATMPW011\VepsInstaller](file://stnaatmpw011/VepsInstaller) -- input into files to download app
+* VEPS Assistant:
+https://corptb-my.sharepoint.com/:u:/g/personal/ctillem_tbdir_net/EXu5Igns9JREhdAy3UiRVxIBlwGwyG_5RpCkiZDVRo529Q
+*More info on VEPS Assistant: [ATI/ATI-VEPS-Assistant (daimlertruck.com)](https://git.t3.daimlertruck.com/ATI/ATI-VEPS-Assistant)
+Sometimes VEPS Assistant link with files is faulty, ask team members if the files don’t work
+•	VEPS override access: https://daimlertruck.service-now.com/sp?id=sc_cat_item&sys_id=733e8b0f1bf5151c6dec42eacd4bcbb4&referrer=popular_items
+	How to fill out: 
+•	Access support looking for: General Application Access
+•	Type of request: Add
+•	Most common application requested: VEPS
+•	Application roles: DTNA_VEPSENG
+•	Dev: No
+•	QA: No
+•	Prod: Yes
+
+CANalyzer:
+(https://www.vector.com/us/en/download/canalyzer-full-installer-17-sp2/)
+
 # **Interns Only: **
 
 # **Intern Hub:**
 * @tbdir.net email for Username and Microsoft/Outlook password
 * Intern Hub: [TM: Intern Hub - RESEARCH & DESIGN (sharepoint.com)](https://corptb.sharepoint.com/sites/TMInternHub/SitePages/Employee-onboarding-team-home.aspx)
 * If something doesn’t work with being able to access the sharepoint, reach out to the Intern and University team – currently Fletcher Wilkin ([fletcher.wilkin@daimlertruck.com](mailto:fletcher.wilkin@daimlertruck.com)), Cambri Berning ([cambri.berning@daimlertruck.com](mailto:cambri.berning@daimlertruck.com)), Caroline Mead ([caroline.mead@daimlertruck.com](mailto:caroline.mead@daimlertruck.com)), and Heidi Howard ([heidi.howard@daimlertruck.com](mailto:heidi.howard@daimlertruck.com))
+
