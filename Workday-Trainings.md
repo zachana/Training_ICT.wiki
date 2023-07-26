@@ -49,3 +49,27 @@ Note also complete HV2 High Voltage Safety Training
 * Introduction to PAR Project Visual Management and CVDs
 * Training
 
+# Daimler On Vehicle Communication Networks [Standard Software for ECUs](https://wd5.myworkday.com/dtna/learning/course/144aa57c83e2019b796238f15d11c403?record=5ec963f958881001a4e5f26080110000&type=9882927d138b100019b928e75843018d)
+
+Daimler On-Vehicle Communication Networks is a three part training series that focusses on the software used on DTNA trucks today including communication and diagnostic protocols.
+
+By the end of this course you will understand:
+*AUTOSAR
+*Xdis
+*Change Request Process
+*Open System Interconnection model
+
+# Daimler On-Vehicle Communication Networks: Part 2  [Daimler Standard Communication Protocols](https://wd5.myworkday.com/dtna/learning/course/144aa57c83e201a7a5b040f15d11ca03?type=9882927d138b100019b928e75843018d)
+
+Daimler On-Vehicle Communication Networks is a three part training series that focusses on the software used on DTNA trucks today including communication and diagnostic protocols.
+
+By the end of this course you will understand:
+
+*What a communication network is
+*Open System Interconnection model and AUTOSAR3
+*What Network performance is
+*Transport Protocols
+*Local Interconnect Network -LIN
+*Controller Area Network –CAN and CAN FD
+*CAN network detail
+*Ethernet
