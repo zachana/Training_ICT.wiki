@@ -21,7 +21,7 @@ By the end of the program you will: ​
 * Hear about Freightliner, Western Star, Detroit, Detroit Connect and Detroit Assurance History​
 * Learn about ERGs, clubs, and volunteering offered by DTNA​
 * Learn about DAISI and how to navigate DAISI​
-* Learn about DISC – and effective communication ​[DISC Link] (https://wd5.myworkday.com/dtna/learning/offering/1b626d53e32410016e5491ebb76a0000?record=5ec963f958881001a69a18488f320000&type=7c48590b5257100009485b7a25ae0068)
+* Learn about DISC – and effective communication ​[DISC Link](https://wd5.myworkday.com/dtna/learning/offering/1b626d53e32410016e5491ebb76a0000?record=5ec963f958881001a69a18488f320000&type=7c48590b5257100009485b7a25ae0068)
 * Learn about Networking and the value of Networking
 * Learn about agility​​
 
