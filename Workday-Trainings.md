@@ -28,7 +28,7 @@ By the end of the program you will: ​
 SIGN UP LINK( UPDATED) - ​
 
 
-# Program: 100, Engineering(https://wd5.myworkday.com/dtna/learning/program/144aa57c83e20163d669ec921312e374?type=2d29754fdb8e100008b50ff6bc94003b)
+# Program: 100, Engineering [Engineering 100 Training Program](https://wd5.myworkday.com/dtna/learning/program/144aa57c83e20163d669ec921312e374?type=2d29754fdb8e100008b50ff6bc94003b)
 * Lets Talk Trucks
 * Product Validation Tour
 * TREAD Act, 2019
@@ -38,7 +38,7 @@ SIGN UP LINK( UPDATED) - ​
 
 Note also complete HV2 High Voltage Safety Training
 
-# Program: 200, System Integration Engineering Training(https://wd5.myworkday.com/dtna/learning/program/573e93fa48851000bb191ac1c98a0000?page=2&record=23c15d5f867610014f506a11f6f20000&type=2d29754fdb8e100008b50ff6bc94003b)
+# Program: 200, System Integration Engineering Training [Engineering 200 System Integration Training Program](https://wd5.myworkday.com/dtna/learning/program/573e93fa48851000bb191ac1c98a0000?page=2&record=23c15d5f867610014f506a11f6f20000&type=2d29754fdb8e100008b50ff6bc94003b)
 
 
 * SMARAGD Engineering Client Training
