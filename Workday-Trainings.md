@@ -1,50 +1,33 @@
 The HR Workdays Platform to Complete: 
 
-Program: New Hire Learning Path Part 1: [Program: New Hire Learning Path ](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b01b3ac63c84fba014282?type=2d29754fdb8e100008b50ff6bc94003b&record=1b6c14ed5df610012007807e8cdd0000)[Part 1 | Learning - Workday (myworkday.com)](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b01b3ac63c84fba014282?type=2d29754fdb8e100008b50ff6bc94003b&record=1b6c14ed5df610012007807e8cdd0000)​
+#Program: New Hire Learning Path Part 1: [Program: New Hire Learning Path ](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b01b3ac63c84fba014282?type=2d29754fdb8e100008b50ff6bc94003b&record=1b6c14ed5df610012007807e8cdd0000)[Part 1 | Learning - Workday (myworkday.com)](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b01b3ac63c84fba014282?type=2d29754fdb8e100008b50ff6bc94003b&record=1b6c14ed5df610012007807e8cdd0000)​
 
 By the end of the program you will: ​
-
 *Be introduced to Daimler Truck North America from John O Leary ​
-
 *Learn about 2030 Strategic Goals ​
-
 *Understand Diversity Equity & Inclusion at DTNA​
-
 *Learn Safety​
-
 *Access to Medical Records, Bloodborne Pathogens, Embryo-Fetus & Reproductive Hazards (Fetal Protection), Emergency Response Plan, Employee *Responsibilities for COVID-19/Coronavirus, Hazard Communication & Globally Harmonized System, Lockout Tagout Awareness, and Personal Protective Equipment​
-
 *Harassment Discrimination & Retaliation Prevention 2023 Training​
-
-​
-
 Required completion before 30 days of training​
 
-Program: New Hire Learning Path Part 2: [Program: New Hire Learning Path ](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b018ece95a57fb801a37e?record=1b6c14ed5df610020a258c36638e0000&type=2d29754fdb8e100008b50ff6bc94003b)[Part 2 | Learning - Workday (myworkday.com)](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b018ece95a57fb801a37e?record=1b6c14ed5df610020a258c36638e0000&type=2d29754fdb8e100008b50ff6bc94003b)​
+#Program: New Hire Learning Path Part 2: [Program: New Hire Learning Path ](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b018ece95a57fb801a37e?record=1b6c14ed5df610020a258c36638e0000&type=2d29754fdb8e100008b50ff6bc94003b)[Part 2 | Learning - Workday (myworkday.com)](https://wd5.myworkday.com/dtna/learning/program/dcef1668441b018ece95a57fb801a37e?record=1b6c14ed5df610020a258c36638e0000&type=2d29754fdb8e100008b50ff6bc94003b)​
 
 By the end of the program you will: ​
-
 *Learn about Operating Committee, and DTNA locations​
-
 *Learn about continuous improvement via Impulse (You control your career) - currently being modified (Our Development Culture) ​
-
 *Get a general overview of products, and consumers of DTNA​
-
 *Hear about Freightliner, Western Star, Detroit, Detroit Connect and Detroit Assurance History​
-
 *Learn about ERGs, clubs, and volunteering offered by DTNA​
-
 *Learn about DAISI and how to navigate DAISI​
-
 *Learn about DISC – and effective communication ​
-
 *Learn about Networking and the value of Networking
 *Learn about agility​​
 
 SIGN UP LINK( UPDATED) - ​
 
 
-Program: 100, Engineering 
+#Program: 100, Engineering 
 *Lets Talk Trucks
 *Product Validation Tour
 *TREAD Act, 2019
@@ -54,7 +37,7 @@ Program: 100, Engineering
 
 Note also complete HV2 High Voltage Safety Training
 
-Program: 200, System Integration Engineering Training
+#Program: 200, System Integration Engineering Training
 
 *SMARAGD Engineering Client Training
 *IMACS+ Training: Fundamentals
