@@ -65,11 +65,26 @@ Daimler On-Vehicle Communication Networks is a three part training series that f
 
 By the end of this course you will understand:
 
-*What a communication network is
-*Open System Interconnection model and AUTOSAR3
-*What Network performance is
-*Transport Protocols
-*Local Interconnect Network -LIN
-*Controller Area Network –CAN and CAN FD
-*CAN network detail
-*Ethernet
+* What a communication network is
+* Open System Interconnection model and AUTOSAR3
+* What Network performance is
+* Transport Protocols
+* Local Interconnect Network -LIN
+* Controller Area Network –CAN and CAN FD
+* CAN network detail
+* Ethernet
+
+# Daimler On-Vehicle Communication Networks: Part 3  [Daimler Standard Diagnostic Protocols](https://wd5.myworkday.com/dtna/learning/course/144aa57c83e201f9777348f15d11d003?type=9882927d138b100019b928e75843018d)
+
+Daimler On-Vehicle Communication Networks is a three part training series that focusses on the software used on DTNA trucks today including communication and diagnostic protocols.
+
+By the end of this course you will understand:
+* Why are Diagnostic Services needed?
+* Unified Diagnostic Services -UDS
+* UDS and the OSI model
+* Transport Protocols
+* UDS and Daimler standard software
+* UDS on CAN –DoCAN
+* UDS on Ethernet -DoIP
+* UDS Diagnostic Services9
+* J1939 Diagnostic
